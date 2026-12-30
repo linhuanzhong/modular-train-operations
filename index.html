@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061321">
+<meta name="description" content="A 12-minute film following 305 modular train units from Shanghai Hongqiao to Beijing South over one operating day.">
+<title>Modular Train Operations · Full-day film</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#061321;color:#eef6ff;font-family:system-ui,sans-serif;min-height:100vh;min-height:100svh;display:grid;place-items:center}
+main{width:min(96vw,calc((100svh - 114px)*16/9),1920px)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{margin-bottom:14px}
+h1{font-size:clamp(15px,1.55vw,24px);letter-spacing:-.02em;font-weight:550;margin:0}
+header span,footer{font-size:clamp(11px,.95vw,15px);color:#a3bdd1}
+header span{color:#76e3ea;font-weight:550;font-variant-numeric:tabular-nums}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#020b13;border-radius:6px;outline:1px solid #20394d}
+footer{margin-top:12px}
+@media(max-width:720px){main{width:96vw}header,footer{flex-wrap:wrap;gap:5px}header span,footer span{display:block;width:100%}}
+@media(orientation:landscape) and (max-height:520px){main{width:min(100vw,177.777svh)}header,footer{display:none}video{border-radius:0}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Shanghai Hongqiao → Beijing South</h1><span>06:00–24:00 &nbsp;·&nbsp; Beijing time</span></header>
+<video aria-label="Modular Train Operations. The full northbound operating day on the Beijing–Shanghai high-speed railway." controls playsinline preload="metadata" poster="poster.jpg" width="1920" height="1080" style="height:auto" src="northbound-90x.mp4">
+<a href="northbound-90x.mp4">Watch the full-day film</a>
+</video>
+<footer><span>Modular Train Operations &nbsp;·&nbsp; 23 stations &nbsp;·&nbsp; 1,318 km</span><span>12 min &nbsp;·&nbsp; 90× &nbsp;·&nbsp; 1080p &nbsp;·&nbsp; 60 fps &nbsp;·&nbsp; Silent</span></footer>
+</main>
+</body>
+</html>
